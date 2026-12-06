@@ -1,14 +1,9 @@
 import Image from "next/image"
 import Link from "next/link"
 
-import { Footer } from "@/components/footer"
-import { Navbar } from "@/components/navbar"
-
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col">
-      <Navbar />
-      <main className="flex-1">
+    <main className="flex-1">
         <section className="relative mx-auto flex min-h-[calc(100vh-12rem)] w-full max-w-5xl items-center justify-center overflow-hidden px-6 py-24 text-center">
           <blockquote className="max-w-3xl">
             <p className="text-2xl font-semibold leading-tight tracking-tight md:text-3xl">
@@ -118,7 +113,5 @@ export default function Home() {
           </div>
         </section>
       </main>
-      <Footer />
-    </div>
   )
 }

@@ -1,7 +1,5 @@
 import Image from "next/image"
 
-import { Footer } from "@/components/footer"
-import { Navbar } from "@/components/navbar"
 import { Calendar } from "@/components/ui/calendar"
 import {
   Carousel,
@@ -44,9 +42,7 @@ export default function EventsPage() {
   const eventDates = upcomingEvents.map((event) => event.date)
 
   return (
-    <div className="flex min-h-screen flex-col">
-      <Navbar />
-      <main className="flex-1 px-6 py-20">
+    <main className="flex-1 px-6 py-20">
         <div className="mx-auto max-w-6xl">
           <h1 className="text-4xl font-semibold tracking-tight">Events</h1>
           <div className="mt-16 grid gap-12 lg:grid-cols-3 lg:items-start">
@@ -136,7 +132,5 @@ export default function EventsPage() {
           </div>
         </div>
       </main>
-      <Footer />
-    </div>
   )
 }
